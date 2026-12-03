@@ -1,0 +1,17 @@
+A laser scan checked against its design.
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+CODE
+  The download script (data/) and the notebook (python/) are licensed under the MIT licence (LICENSE).
+
+THE DATA (model/L3_HW_C110.ifc, and what data/download.py fetches)
+  Alsuhaibani, A., Rojas, J., Leffel, C., Ma, J. W. and Leite, F., "LivingBIM Dataset: As-designed and As-built
+  Dataset for an Academic Building including BIM 3D models, Point Clouds, and Panoramic Images", version 5, Zenodo,
+  2025, https://doi.org/10.5281/zenodo.17934615. Licensed under Creative Commons Attribution 4.0 International.
+  Room L3_C110: the as-designed model (L3_HW_C110.ifc, unchanged) and the laser scan (L3_C110.pts, not copied here
+  because of its size; data/download.py fetches it). Downloaded 2026-12-02.
+
+MADE FROM IT (results/, visuals/)
+  Plotlay's check of the scan against the model and the pictures of it: Creative Commons Attribution 4.0
+  International (LICENSE-DATA). Credit: "Plotlay (getplotlay.com). Data: LivingBIM Dataset, Alsuhaibani et al.,
+  UT Austin, CC BY 4.0."
