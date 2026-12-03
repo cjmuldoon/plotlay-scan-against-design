@@ -1,10 +1,10 @@
-# A laser scan checked against its design
+# A laser scan of a classroom checked against its building model
 
-A university classroom's laser scan lined up with its as-designed Revit model in [Plotlay](https://www.getplotlay.com), then every point measured to the nearest design surface and every element banded: within 10 mm, 10 to 25 mm, over 25 mm. **Live version:** [getplotlay.com/showcase/scan-against-design](https://www.getplotlay.com/showcase/scan-against-design/)
+A laser scanner measured 42.5 million points on the walls, floor, ceiling and glazing of a real classroom at the University of Texas at Austin (a point cloud). In [Plotlay](https://www.getplotlay.com) those points were lined up with the building model (BIM) the room was designed from, every point was measured to the nearest surface of the model, and every part of the model was banded: within 10 mm, 10 to 25 mm, over 25 mm. **Live version:** [getplotlay.com/showcase/scan-against-design](https://www.getplotlay.com/showcase/scan-against-design/)
 
 ![Each element checked, in its band, over the scan](visuals/elements.jpg)
 
-- **17 of 31 elements sit more than 10 mm from the design** by the median of their points, 1 of them over 25 mm. Most are the curtain wall's mullions and panels.
+- **17 of 31 parts of the model sit more than 10 mm from the scan** by the median of their points, 1 of them over 25 mm. Most are the curtain wall's mullions and panels.
 - **The four room walls and the floor slab sit within 7 mm.**
 - **The lineup:** three matched points (34 mm out on average), then a best fit to the walls, floor and columns, 10 mm across 22,071 points.
 - **1,850,742 points checked against 171 model elements in 0.8 s** in the browser; 1,003,452 were within the 50 mm search distance.
