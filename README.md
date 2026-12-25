@@ -5,7 +5,7 @@ A laser scanner measured 42.5 million points on the walls, floor, ceiling and gl
 ![Each element checked, in its band, over the scan](visuals/elements.jpg)
 
 - **17 of 31 parts of the model sit more than 10 mm from the scan** by the median of their points, 1 of them over 25 mm. Most are the curtain wall's mullions and panels.
-- **The four room walls and the floor slab sit within 7 mm.**
+- **The four room walls and the floor slab sit within 8 mm** (7.3 mm at most).
 - **The lineup:** three matched points (34 mm out on average), then a best fit to the walls, floor and columns, 10 mm across 22,071 points.
 - **1,850,742 points checked against 171 model elements in 0.8 s** in the browser; 1,003,452 were within the 50 mm search distance.
 
